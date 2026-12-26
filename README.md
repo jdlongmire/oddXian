@@ -4,6 +4,8 @@ Welcome to my public repository of articles, essays, and reflections. This space
 
 Each piece here is a work-in-progress or finalized draft made available for public engagement, citation, or critique.
 
+**Governing layer:** oddXian publishing and media sits under the [Biblical Christian Designism](https://github.com/jdlongmire/biblical-christian-designism) federated head (JD Longmire direction, 2026-12-26); see its [repository index](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/REPOSITORIES.md). This registration is governance and index placement only: it changes no content, publication pipeline, Pages site, domain, doctrine, or publication approval, which remains JD Longmire's.
+
 ---
 
 ## Topics Covered
